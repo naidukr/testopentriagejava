@@ -1,0 +1,8 @@
+com\example\opentriage\config\OpenApiConfig.class
+com\example\opentriage\controller\TriageController.class
+com\example\opentriage\model\HuggingFaceResult.class
+com\example\opentriage\model\TriageRequest.class
+com\example\opentriage\model\TriageResponse.class
+com\example\opentriage\OpenTriageApplication.class
+com\example\opentriage\config\HuggingFaceConfig.class
+com\example\opentriage\service\TriageService.class
